@@ -1,0 +1,1 @@
+create database recetas_db;
