@@ -26,4 +26,7 @@ public class RecetaRequestDto {
 
     @NotBlank
     String tiempo;
+
+    @NotBlank
+    String imagen;
 }

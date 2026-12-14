@@ -14,11 +14,12 @@ import lombok.Setter;
 @NoArgsConstructor
 public class RecetaResponseDto {
 
-    public RecetaResponseDto(Long id, String name, String descripcion, String tiempo) {
+    public RecetaResponseDto(Long id, String name, String descripcion, String tiempo, String imagen) {
         this.id = id;
         this.name = name;
         this.descripcion = descripcion;
         this.tiempo = tiempo;
+        this.imagen = imagen;
     }
 
     @NotNull
@@ -29,4 +30,6 @@ public class RecetaResponseDto {
     String descripcion;
     @NotBlank
     String tiempo;
+    @NotBlank
+    String imagen;
 }
